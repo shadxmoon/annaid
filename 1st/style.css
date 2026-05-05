@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.form-container{
+    background-color: rgb(235, 233, 233); 
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+.form__item{
+    margin: 10px 0;
+}
+.form__field{
+    padding: 8px;
+    border-radius: 5px;
+    background-color:rgb(241, 241, 241);
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    border: none;
+    margin-top: 5px;
+}
+.form__btn{
+    background-color: rgb(219, 147, 181);
+    padding: 8px 10px;
+    margin-top: 5px;
+    font-size: 14px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    border:none;
+    width: 100%;
+}
+.form__btn:hover,
+.form__btn:focus{
+    background-color: rgb(228, 136, 179);
+    transform: scale(1.01);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.form__field:hover,
+.form__field:focus{
+    background-color:rgb(241, 243, 242);
+}
+
+.form__field:disabled{
+    border: 2px solid rgb(138, 138, 138);
+    background-color: rgb(216, 215, 215);
+}
+
+.form__field.valid{
+    border: 1px solid rgb(174, 201, 192);
+    background-color: rgb(233, 240, 236);
+}
+.form__field.invalid{
+    border: 1px solid rgb(219, 147, 181);
+    background-color: rgb(236, 175, 204);
+}
+.form__message-validate{
+    color: rgb(182, 105, 141);
+}
