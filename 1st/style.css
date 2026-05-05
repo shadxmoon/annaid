@@ -1,23 +1,29 @@
 body{
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: rgb(204, 200, 200);
 }
 .form-container{
     background-color: rgb(235, 233, 233); 
     padding: 10px 15px;
     border-radius: 15px;
-}
-
-.form__item{
-    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 .form__field{
     padding: 8px;
     border-radius: 5px;
-    background-color:rgb(241, 241, 241);
+    background-color:rgb(243, 238, 238);
     box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
     border: none;
     margin-top: 5px;
+    width: 100%;
+    box-sizing: border-box;
 }
 .form__btn{
     background-color: rgb(219, 147, 181);
@@ -38,7 +44,7 @@ body{
 }
 .form__field:hover,
 .form__field:focus{
-    background-color:rgb(241, 243, 242);
+    background-color:rgb(231, 223, 231);
 }
 
 .form__field:disabled{
@@ -52,8 +58,10 @@ body{
 }
 .form__field.invalid{
     border: 1px solid rgb(219, 147, 181);
-    background-color: rgb(236, 175, 204);
+    background-color: rgb(235, 193, 213);
 }
 .form__message-validate{
     color: rgb(182, 105, 141);
+    min-height: 18px;
+    font-size: 12px;
 }

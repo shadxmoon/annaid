@@ -17,11 +17,11 @@ form.addEventListener('submit', (e) => {
             textMessage += "поле должно быть заполнено <br>"
         }
         
-        if(inputElement.type == "email" && !isValidEmail(inputElement.value) && inputElement.value !== "") {
-            textMessage += "электронная почта должна содержать символ @ ... <br>" 
+        if(inputElement.type == "email" && !isValidEmail(inputElement.value)) {
+            textMessage += "поле должно содержать символ @ ... <br>" 
         }
 
-        if(inputElement.type == "password" && !isValidPassword(inputElement.value) && inputElement.value !== "") {
+        if(inputElement.type == "password" && !isValidPassword(inputElement.value)) {
             textMessage += "пароль должен содержать минимум 8 символов<br>" 
         }
         if(textMessage != ""){
@@ -43,4 +43,3 @@ function isValidEmail(email) {
 function isValidPassword(password) {
     return password.length >= 8;
 }
-
